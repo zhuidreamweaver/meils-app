@@ -1,0 +1,108 @@
+:root {
+  --color-core-brand-6: #0068ff;
+
+  --color-text-text-primary: #1f2023;
+  --color-text-text-secondary: #484b51;
+  --color-text-text-tertiary: #73757a;
+
+  --color-text-text-success: #00b96b;
+  --color-text-text-error: #f04438;
+  --color-text-text-warning: #f79009;
+
+  --color-function-trade-buy: #00b96b;
+  --color-function-trade-sell: #f04438;
+
+  --color-line-border-subtle: #e6e8eb;
+  --color-line-border-strong: #c9cdd4;
+
+  --color-bg-primary: #f7f8fa;
+  --color-bg-secondary: #ffffff;
+  --color-bg-tertiary: #ffffff;
+  --color-bg-always-white: #ffffff;
+  --color-bg-always-black: #000000;
+
+  --shadow-md: 0 8px 24px rgba(13, 31, 66, 0.08);
+  --shadow-lg: 0 16px 40px rgba(13, 31, 66, 0.14);
+  --shadow-focus: 0 0 0 3px rgba(0, 104, 255, 0.24);
+
+  --radius-xs: 2px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  --z-dropdown: 10;
+  --z-sticky: 90;
+  --z-overlay: 99;
+  --z-bar: 100;
+
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+}
+
+.classic-dark {
+  --color-text-text-primary: #f5f7fa;
+  --color-text-text-secondary: #c6cbd3;
+  --color-text-text-tertiary: #9fa6b2;
+
+  --color-line-border-subtle: #33363d;
+  --color-line-border-strong: #4a4f57;
+
+  --color-bg-primary: #111317;
+  --color-bg-secondary: #1a1d22;
+  --color-bg-tertiary: #242830;
+
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.45);
+  --shadow-focus: 0 0 0 3px rgba(0, 104, 255, 0.36);
+}
+
+/**
+ * 儲備證明落地頁：亮/暗通過 .por-page--light / .por-page--dark 切換 token
+ */
+.por-page {
+  --layout-max-width: 1200px;
+}
+
+.por-page.por-page--dark {
+  --color-core-brand-6: #c1ff2e;
+  --por-color-text-on-brand: #0b0e11;
+
+  --color-text-text-primary: #ffffff;
+  --color-text-text-secondary: #a0a3a7;
+  --color-text-text-tertiary: #73757a;
+
+  --color-line-border-subtle: #2a2d33;
+  --color-line-border-strong: #3d4149;
+
+  --color-bg-primary: #0b0e11;
+  --color-bg-secondary: #14161a;
+  --color-bg-tertiary: #1c1f24;
+
+  --por-footer-bg: var(--color-bg-always-black);
+
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.5);
+  --shadow-focus: 0 0 0 3px rgba(193, 255, 46, 0.35);
+}
+
+.por-page.por-page--light {
+  --color-core-brand-6: #c1ff2e;
+  --por-color-text-on-brand: #0b0e11;
+
+  --color-text-text-primary: #1f2023;
+  --color-text-text-secondary: #484b51;
+  --color-text-text-tertiary: #73757a;
+
+  --color-line-border-subtle: #e6e8eb;
+  --color-line-border-strong: #c9cdd4;
+
+  --color-bg-primary: #f7f8fa;
+  --color-bg-secondary: #ffffff;
+  --color-bg-tertiary: #f2f3f4;
+
+  --por-footer-bg: #eef0f3;
+
+  --shadow-md: 0 8px 24px rgba(13, 31, 66, 0.08);
+  --shadow-lg: 0 16px 40px rgba(13, 31, 66, 0.14);
+  --shadow-focus: 0 0 0 3px rgba(193, 255, 46, 0.35);
+}
